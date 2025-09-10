@@ -15,15 +15,15 @@ In this table you find an overview of the Arduino cores the tests are currently 
 | can_connected2_node2           | :white_check_mark:   |         :x:          |     :question:       |     :question:       |
 | can_single                     |         :x:          |         :x:          |     :question:       |     :question:       |
 | digitalio_single               | :white_check_mark:   | :white_check_mark:   |     :question:       | :white_check_mark:   |
-| interrupts_single              |         :x:          | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |
+| interrupts_single              |         :x:          | :white_check_mark:   |     :question:       | :white_check_mark:   |
 | pulse_board1                   | :white_check_mark:   | :white_check_mark:   |     :question:       | :white_check_mark:   |
 | pulse_board2                   | :white_check_mark:   | :white_check_mark:   |     :question:       | :white_check_mark:   |
-| random                         | :white_check_mark:   | :white_check_mark:   | :white_check_mark:   |     :question:       |
+| random                         | :white_check_mark:   | :white_check_mark:   |     :question:       |     :question:       |
 | spi_connected1_loopback        |         :x:          |         :x:          |     :question:       |     :question:       |
 | spi_connected2_masterpingpong  |         :x:          |         :x:          |     :question:       |     :question:       |
 | spi_connected2_slavepingpong   |         :x:          |         :x:          |     :question:       |     :question:       |
-| time_single                    |         :x:          |         :x:          | :white_check_mark:   | :white_check_mark:   |
-| tone_no_tone                   |         :x:          |         :x:          | :white_check_mark:   | :white_check_mark:   |
+| time_single                    |         :x:          |         :x:          |     :question:       | :white_check_mark:   |
+| tone_no_tone                   |         :x:          |         :x:          |     :question:       | :white_check_mark:   |
 | uart_connected2_rx             |     :question:       |     :question:       |     :question:       | :white_check_mark:   |
 | uart_connected2_tx             |     :question:       |     :question:       |     :question:       | :white_check_mark:   |
 | uart_rx                        |     :question:       |     :question:       |     :question:       | :white_check_mark:   |
@@ -36,6 +36,6 @@ In this table you find an overview of the Arduino cores the tests are currently 
 | wifi_sta                       |   :no_entry_sign:    |   :no_entry_sign:    |   :no_entry_sign:    |   :no_entry_sign:    |
 | wifi_udp_client                |   :no_entry_sign:    |   :no_entry_sign:    |   :no_entry_sign:    |   :no_entry_sign:    |
 | wifi_udp_server                |   :no_entry_sign:    |   :no_entry_sign:    |   :no_entry_sign:    |   :no_entry_sign:    |
-| wire_connected1_pingpong       |         :x:          | :white_check_mark:   | :white_check_mark:   |     :question:       |
+| wire_connected1_pingpong       |         :x:          | :white_check_mark:   |     :question:       |     :question:       |
 | wire_connected2_masterpingpong | :white_check_mark:   | :white_check_mark:   |     :question:       | :white_check_mark:   |
 | wire_connected2_slavepingpong  | :white_check_mark:   | :white_check_mark:   |     :question:       | :white_check_mark:   |
