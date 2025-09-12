@@ -19,9 +19,9 @@ In this table you find an overview of the Arduino cores the tests are currently 
 | pulse_board1                   | :white_check_mark:   | :white_check_mark:   |     :question:       | :white_check_mark:   |
 | pulse_board2                   | :white_check_mark:   | :white_check_mark:   |     :question:       | :white_check_mark:   |
 | random                         | :white_check_mark:   | :white_check_mark:   |     :question:       | :white_check_mark:   |
-| spi_connected1_loopback        |         :x:          |         :x:          |     :question:       |     :question:       |
+| spi_connected1_loopback        |         :x:          |         :x:          |     :question:       |         :x:          |
 | spi_connected2_masterpingpong  |         :x:          |         :x:          |     :question:       | :white_check_mark:   |
-| spi_connected2_slavepingpong   |         :x:          |         :x:          |     :question:       | :white_check_mark:   |
+| spi_connected2_slavepingpong   |         :x:          |         :x:          |     :question:       |         :x:          |
 | time_single                    |         :x:          |         :x:          |     :question:       | :white_check_mark:   |
 | tone_no_tone                   |         :x:          |         :x:          |     :question:       | :white_check_mark:   |
 | uart_connected2_rx             |     :question:       |     :question:       |     :question:       |     :question:       |
