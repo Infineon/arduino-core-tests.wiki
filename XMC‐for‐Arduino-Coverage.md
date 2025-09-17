@@ -39,3 +39,4 @@ In this table you find an overview of the Arduino cores the tests are currently 
 | wire_connected1_pingpong       |         :x:          | :white_check_mark:   |     :question:       | :white_check_mark:   |
 | wire_connected2_masterpingpong | :white_check_mark:   | :white_check_mark:   |     :question:       | :white_check_mark:   |
 | wire_connected2_slavepingpong  | :white_check_mark:   | :white_check_mark:   |     :question:       | :white_check_mark:   |
+| test_onewire_DS18x20           |         :x:          |         :x:          |     :question:       |     :question:       |
